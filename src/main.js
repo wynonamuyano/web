@@ -1,4 +1,4 @@
-import './styles.css';
+document.documentElement.classList.add('js-enabled');
 
 const menuToggle = document.querySelector('.menu-toggle');
 const nav = document.querySelector('.topnav');
