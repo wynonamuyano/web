@@ -87,8 +87,8 @@ button { font: inherit; }
 .projects-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 .project-card { display: block; min-width: 0; }
 .project-card--wide { margin-top: 0; }
-.project-visual { position: relative; overflow: hidden; aspect-ratio: .72; background: #c6b7a3; border: 1px solid rgba(244,241,234,.34); }
-.project-card--wide .project-visual { aspect-ratio: .72; }
+.project-visual { position: relative; overflow: hidden; aspect-ratio: 1.163 / 1; background: #c6b7a3; border: 1px solid rgba(244,241,234,.34); }
+.project-card--wide .project-visual { aspect-ratio: 1.163 / 1; }
 .project-visual > img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: center center; transition: transform .8s cubic-bezier(.2,.65,.2,1), filter .4s ease; }
 .velure-visual { background: #18191a; }
 .velure-visual img { object-position: center; filter: saturate(.78) contrast(1.05); }
@@ -211,7 +211,7 @@ button { font: inherit; }
   .light-link { display: inline-block; margin-top: 30px; }
   .projects-grid { grid-template-columns: 1fr; gap: 52px; }
   .project-card--wide { margin-top: 0; }
-  .project-card--wide .project-visual, .project-visual { aspect-ratio: 1.18; }
+  .project-card--wide .project-visual, .project-visual { aspect-ratio: 1.163 / 1; }
   .project-info p { text-align: right; max-width: 120px; line-height: 1.4; }
   .project-overlay { opacity: 1; }
   .services { padding-top: 85px; padding-bottom: 100px; }
