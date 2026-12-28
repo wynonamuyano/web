@@ -126,9 +126,10 @@ button { font: inherit; }
 .service-column h2 { font: 500 clamp(36px, 4vw, 62px)/.93 var(--serif); letter-spacing: -.08em; margin: 0 0 44px -.08em; }
 .service-column h2 em { color: #a29789; }
 .competency-list { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
-.competency-list li { display: grid; grid-template-columns: 28px 1fr 20px; align-items: center; gap: 10px; min-height: 63px; border-bottom: 1px solid var(--line); }
+.competency-list li { display: grid; grid-template-columns: 28px 1fr 20px; align-items: start; gap: 10px; min-height: 63px; padding: 16px 0; border-bottom: 1px solid var(--line); }
 .competency-list span, .competency-list i { font: 9px var(--mono); color: var(--muted); }
-.competency-list b { font-size: 12px; font-weight: 500; }
+.competency-list b { display: block; font-size: 12px; font-weight: 500; }
+.competency-list small { display: block; margin-top: 7px; color: var(--muted); font: 11px/1.45 var(--sans); }
 .competency-list i { font-size: 18px; text-align: right; transition: transform .25s ease; }
 .competency-list li:hover i { transform: translate(3px, -3px); }
 .column-head { display: flex; justify-content: space-between; gap: 18px; align-items: baseline; border-top: 1px solid var(--line); padding-top: 11px; margin-bottom: 34px; }
