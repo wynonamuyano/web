@@ -84,7 +84,7 @@ button { font: inherit; }
 .work-head h2 { font: 500 clamp(42px, 5vw, 82px)/.92 var(--serif); letter-spacing: -.08em; margin: 28px 0 0 -.08em; text-transform: uppercase; }
 .work-head h2 em { color: #9e9586; }
 .light-link { font: 10px var(--mono); text-transform: uppercase; letter-spacing: .1em; padding-bottom: 5px; }
-.projects-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.projects-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 .project-card { display: block; min-width: 0; }
 .project-card--wide { margin-top: 0; }
 .project-visual { position: relative; overflow: hidden; aspect-ratio: .72; background: #c6b7a3; border: 1px solid rgba(244,241,234,.34); }
