@@ -10,6 +10,8 @@ const types = {
   '.js': 'text/javascript; charset=utf-8',
   '.css': 'text/css; charset=utf-8',
   '.json': 'application/json; charset=utf-8',
+  '.png': 'image/png',
+  '.webp': 'image/webp',
   '.svg': 'image/svg+xml',
   '.ico': 'image/x-icon'
 };
@@ -20,6 +22,8 @@ const server = createServer(async (req, res) => {
   const safePath = normalize(requested).replace(/^\.{2}(\/|\\)/, '');
   const filePath = url.pathname === '/manus-routes.json'
     ? join(root, 'public', 'manus-routes.json')
+    : safePath.startsWith('/assets/')
+      ? join(root, 'public', 'assets', safePath.slice('/assets/'.length))
     : join(root, safePath);
 
   try {
