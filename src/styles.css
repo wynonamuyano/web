@@ -196,8 +196,8 @@ button { font: inherit; }
   .hero { min-height: auto; padding-top: 20px; padding-bottom: 76px; }
   .hero-stage { min-height: auto; }
   .hero-copy { padding-top: 58px; }
-  .hero-title { display: block; white-space: normal; font-size: clamp(76px, 24vw, 150px); margin-bottom: 48px; }
-  .hero-title > span { display: block; }
+  .hero-title { display: flex; white-space: nowrap; font-size: clamp(48px, 15vw, 92px); letter-spacing: -.1em; margin-bottom: 48px; }
+  .hero-title > span { display: inline-block; }
   .hero-intro { width: 76%; margin: 0 0 0 5%; }
   .signature { margin-left: 40%; }
   .hero-art { position: relative; width: 78%; right: auto; top: auto; margin-left: auto; margin-right: 8%; }
