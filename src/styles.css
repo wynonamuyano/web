@@ -45,6 +45,7 @@ button { font: inherit; }
 .intro-label span { display: block; color: var(--accent); font: 500 12px var(--mono); letter-spacing: .18em; text-transform: uppercase; margin-bottom: 8px; }
 .intro-label strong { display: block; font: 500 21px/1.02 var(--sans); letter-spacing: .08em; text-transform: uppercase; }
 .intro-summary { font-size: 14px; line-height: 1.65; margin: 0; color: #484640; }
+.resume-link { display: inline-block; margin-top: 24px; font: 10px var(--mono); text-transform: uppercase; letter-spacing: .1em; }
 .signature { font: italic 500 28px var(--serif); margin: 44px 0 0 2%; transform: rotate(-6deg); transform-origin: left center; color: var(--accent); }
 .hero-art { position: absolute; width: min(41%, 500px); right: 13%; top: clamp(124px, 9vw, 150px); z-index: 3; }
 .hero-art.reveal { opacity: 1; transform: none; }
